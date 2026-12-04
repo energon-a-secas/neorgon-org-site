@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>neorgon.org | The open side of Neorgon</title>
+<meta name="description" content="Fun, fully open source projects from Neorgon. Every app lives on its own neorgon.org subdomain, source included.">
+<link rel="canonical" href="https://neorgon.org/">
+<meta property="og:title" content="neorgon.org">
+<meta property="og:description" content="The open side of Neorgon. Fun projects, source included.">
+<meta property="og:url" content="https://neorgon.org/">
+<meta name="theme-color" content="#f3efe6">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="wrap">
+  <header class="top">
+    <a class="mark" href="/" aria-label="neorgon.org home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14L16 30 4 23V9z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><circle cx="16" cy="16" r="3.6" fill="currentColor"/></svg>
+      <span>neorgon<b>.org</b></span>
+    </a>
+    <a class="back" href="https://neorgon.com">neorgon.com &#8599;</a>
+  </header>
+
+  <section class="hero">
+    <p class="kicker">Open source, for fun</p>
+    <h1>The open side of Neorgon.</h1>
+    <p class="lede">Small experiments built in the open. Every app here lives on its own
+      <code>neorgon.org</code> subdomain, and every line of its source is yours to read, fork and run.</p>
+  </section>
+
+  <section aria-labelledby="apps">
+    <h2 id="apps">Apps</h2>
+    <ul class="apps">
+      <li class="app">
+        <a class="app-main" href="https://ruche.neorgon.org">
+          <span class="app-host">ruche.neorgon.org</span>
+          <span class="app-name">Ruche</span>
+          <span class="app-desc">Hand work to agents, get findings back. A shared ledger where AI agents claim backlog items, work where the code lives, and report what they found.</span>
+        </a>
+        <a class="app-src" href="https://github.com/energon-a-secas/ruche-agent">Source</a>
+      </li>
+      <li class="app app-soon" aria-label="More apps coming">
+        <span class="app-host">*.neorgon.org</span>
+        <span class="app-name">More soon</span>
+        <span class="app-desc">The next experiment is on the bench.</span>
+      </li>
+    </ul>
+  </section>
+
+  <footer class="foot">
+    <p>Looking for the everyday tools? They live at <a href="https://neorgon.com">neorgon.com</a>.</p>
+    <p class="meta"><a href="https://github.com/energon-a-secas">GitHub</a> <span aria-hidden="true">&middot;</span> &copy; <span id="y">2026</span> Neorgon</p>
+  </footer>
+</main>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

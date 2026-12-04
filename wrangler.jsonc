@@ -1,0 +1,15 @@
+// Cloudflare Workers static assets, the same shape as ruche-agent. Serves dist/ only:
+// run `make dist` first. The custom domains add the apex and www records to the
+// neorgon.org zone on first deploy; nothing else in the zone is touched.
+{
+  "name": "neorgon-org",
+  "compatibility_date": "2026-12-01",
+  "routes": [
+    { "pattern": "neorgon.org", "custom_domain": true },
+    { "pattern": "www.neorgon.org", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}
