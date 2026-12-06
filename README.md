@@ -1,9 +1,9 @@
 # neorgon.org
 
-The open side of Neorgon: fun, fully open source projects, each on its own
+The polished side of Neorgon: finished, maintained apps, each on its own
 `neorgon.org` subdomain. This repo is the index page at the apex.
 
-The everyday tools live at [neorgon.com](https://neorgon.com).
+The open source projects and experiments live at [neorgon.com](https://neorgon.com).
 
 ## Apps
 
