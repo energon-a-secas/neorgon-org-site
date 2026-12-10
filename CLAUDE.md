@@ -6,5 +6,5 @@ Static index for the apex of neorgon.org. Plain HTML and one stylesheet, no buil
 - Deploy is `make deploy` (Workers static assets, custom domains `neorgon.org` and `www.neorgon.org`).
   Production deploys need L's go-ahead.
 - The zone also holds `cdn.neorgon.org` (R2) and Cloudflare Email Routing MX records. Leave them alone.
-- Adding an app: one `<li class="app">` in `index.html`, one line in `README.md`.
+- Adding an app: it must pass the six rules in `standard/index.html`; then one `<li class="app">` in `index.html`, a row in the standard's status table, one line in `README.md`.
 - No em dash characters anywhere (fleet rule).
