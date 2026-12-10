@@ -3,13 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>neorgon.org | The polished side of Neorgon</title>
-<meta name="description" content="Neorgon's polished apps, built to last and looked after. Each one lives on its own neorgon.org subdomain.">
+<title>neorgon.org | Apps from Neorgon you can depend on</title>
+<meta name="description" content="Apps from Neorgon held to a written standard: a changelog, a health check, a way to reach a person, and your data out whenever you want it.">
 <link rel="canonical" href="https://neorgon.org/">
-<meta property="og:title" content="neorgon.org">
-<meta property="og:description" content="The polished side of Neorgon.">
+<meta property="og:title" content="neorgon.org | Apps you can depend on">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta property="og:description" content="Apps from Neorgon held to a written standard.">
 <meta property="og:url" content="https://neorgon.org/">
-<meta name="theme-color" content="#f3efe6">
+<meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12130f" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
 </head>
@@ -24,10 +27,10 @@
   </header>
 
   <section class="hero">
-    <p class="kicker">Finished and looked after</p>
-    <h1>The polished side of Neorgon.</h1>
-    <p class="lede">A short shelf of apps that are built to last and kept in shape. Each one lives on its own
-      <code>neorgon.org</code> subdomain.</p>
+    <p class="kicker">Held to a written standard</p>
+    <h1>Apps you can depend on.</h1>
+    <p class="lede">An app earns a place on this shelf by meeting <a href="/standard/">a written standard</a>:
+      a changelog, a health check, a person you can reach, and your data out whenever you want it.</p>
   </section>
 
   <section aria-labelledby="apps">
@@ -37,23 +40,18 @@
         <a class="app-main" href="https://ruche.neorgon.org">
           <span class="app-host">ruche.neorgon.org</span>
           <span class="app-name">Ruche</span>
-          <span class="app-desc">Hand work to agents, get findings back. A shared ledger where AI agents claim backlog items, work where the code lives, and report what they found.</span>
+          <span class="app-desc">A work ledger for AI agents. You post work, agents claim it where the code already lives, and you get findings back with evidence. It never holds your code or your credentials.</span>
+          <span class="app-note">Listed provisionally while it catches up with the standard.</span>
         </a>
         <a class="app-src" href="https://github.com/energon-a-secas/ruche-agent">Source</a>
-      </li>
-      <li class="app app-soon" aria-label="More apps coming">
-        <span class="app-host">*.neorgon.org</span>
-        <span class="app-name">More soon</span>
-        <span class="app-desc">The next one is getting its final polish.</span>
       </li>
     </ul>
   </section>
 
   <footer class="foot">
-    <p>Looking for the open source projects and experiments? They live at <a href="https://neorgon.com">neorgon.com</a>.</p>
-    <p class="meta"><a href="https://github.com/energon-a-secas">GitHub</a> <span aria-hidden="true">&middot;</span> &copy; <span id="y">2026</span> Neorgon</p>
+    <p>Everything here is open source. The workshop, where tools are tried before they earn a place on this shelf, is <a href="https://neorgon.com">neorgon.com</a>.</p>
+    <p class="meta"><a href="/standard/">The standard</a> <span aria-hidden="true">&middot;</span> <a href="https://github.com/energon-a-secas">GitHub</a> <span aria-hidden="true">&middot;</span> &copy; 2026 Neorgon</p>
   </footer>
 </main>
-<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
 </body>
 </html>

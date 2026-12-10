@@ -37,14 +37,27 @@ h2 { font: 600 13px var(--mono); letter-spacing: .08em; text-transform: uppercas
 .apps { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
 .app { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
 .app-main { display: grid; gap: 4px; padding: 20px 22px; text-decoration: none; border-radius: 14px; }
-.app:not(.app-soon):hover { border-color: var(--accent); }
+.app:hover { border-color: var(--accent); }
 .app-host { font: 13px var(--mono); color: var(--accent); }
 .app-name { font-size: 22px; font-weight: 700; }
 .app-desc { color: var(--dim); max-width: 34em; }
 .app-src { position: absolute; top: 18px; right: 20px; font: 13px var(--mono); color: var(--dim); }
 .app-src:hover { color: var(--ink); }
-.app-soon { display: grid; gap: 4px; padding: 20px 22px; background: transparent; border-style: dashed; }
-.app-soon .app-host, .app-soon .app-name { color: var(--dim); }
 .foot { margin-top: auto; padding-top: 64px; color: var(--dim); font-size: 15px; }
 .foot p { margin: 4px 0; }
 .foot .meta { font: 13px var(--mono); }
+.lede a { color: var(--ink); }
+/* The standard page: a numbered list and a small status table. */
+.std { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; counter-reset: std; }
+.std li { counter-increment: std; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 22px 18px 60px; position: relative; }
+.std li::before { content: counter(std); position: absolute; left: 22px; top: 18px; font: 600 15px/1.6 var(--mono); color: var(--accent); }
+.std b { display: block; font-size: 18px; }
+.std p { margin: 4px 0 0; color: var(--dim); }
+.prose { margin: 36px 0 0; }
+.prose h2 { margin-top: 36px; }
+.prose p { color: var(--dim); max-width: 40em; }
+.status { width: 100%; border-collapse: collapse; font-size: 15px; }
+.status th, .status td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+.status th { font: 600 12px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--dim); }
+.table-wrap { overflow-x: auto; }
+.app-note { font: 13px var(--mono); color: var(--dim); margin-top: 6px; }

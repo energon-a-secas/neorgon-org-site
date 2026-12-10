@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The standard | neorgon.org</title>
+<meta name="description" content="What an app has to do to be listed on neorgon.org, and what takes it off again.">
+<link rel="canonical" href="https://neorgon.org/standard/">
+<meta property="og:title" content="The neorgon.org standard">
+<meta property="og:description" content="What an app has to do to be listed on neorgon.org.">
+<meta property="og:url" content="https://neorgon.org/standard/">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12130f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="wrap">
+  <header class="top">
+    <a class="mark" href="/" aria-label="neorgon.org home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14L16 30 4 23V9z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><circle cx="16" cy="16" r="3.6" fill="currentColor"/></svg>
+      <span>neorgon<b>.org</b></span>
+    </a>
+    <a class="back" href="https://neorgon.com">neorgon.com &#8599;</a>
+  </header>
+
+  <section class="hero">
+    <p class="kicker">The standard</p>
+    <h1>Six things every app here does.</h1>
+    <p class="lede">neorgon.com is the workshop: anything can go up there, and plenty of it is an experiment.
+      An app moves to its own <code>neorgon.org</code> subdomain only when it does all six of these, and it
+      goes back to the workshop if it stops.</p>
+  </section>
+
+  <section aria-labelledby="rules">
+    <h2 id="rules">The six</h2>
+    <ol class="std">
+      <li><b>A version and a changelog.</b><p>Every release has a number, and a public page says what changed in it and when.</p></li>
+      <li><b>A health check anyone can run.</b><p>A public URL or command that says whether the app is working right now.</p></li>
+      <li><b>A person you can reach.</b><p>A named way to report a problem, and an answer within seven days.</p></li>
+      <li><b>Your data out, and gone when you ask.</b><p>Anything you put in can be exported in an open format and deleted for good.</p></li>
+      <li><b>A plain privacy line.</b><p>What the app stores, where, and for how long, in a few sentences on the app itself.</p></li>
+      <li><b>No surprise breakage.</b><p>Thirty days with no breaking change shipped without notice in the changelog first.</p></li>
+    </ol>
+  </section>
+
+  <section class="prose" aria-labelledby="leaving">
+    <h2 id="leaving">Coming off the shelf</h2>
+    <p>An app that misses any of the six for thirty days goes back to neorgon.com, with a line in its
+      changelog saying why. It keeps its address and keeps working; it just stops making the promise.</p>
+  </section>
+
+  <section class="prose" aria-labelledby="where">
+    <h2 id="where">Where each app stands</h2>
+    <p>Checked by hand. An app listed before this page existed is on the shelf provisionally until every row says yes.</p>
+    <div class="table-wrap">
+      <table class="status">
+        <thead><tr><th scope="col">App</th><th scope="col">The six</th><th scope="col">Missing</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://ruche.neorgon.org">Ruche</a></td><td>Provisional</td><td>A changelog page, a named contact, an export, and a dated thirty-day record</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <p><a href="/">Back to the shelf</a></p>
+    <p class="meta"><a href="https://github.com/energon-a-secas/neorgon-org-site">Source</a> <span aria-hidden="true">&middot;</span> &copy; 2026 Neorgon</p>
+  </footer>
+</main>
+</body>
+</html>

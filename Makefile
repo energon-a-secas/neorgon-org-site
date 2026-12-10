@@ -1,6 +1,6 @@
 .DEFAULT_GOAL := help
 PORT = 8907
-SITE = index.html 404.html style.css favicon.svg robots.txt sitemap.xml _headers
+SITE = index.html standard 404.html style.css favicon.svg robots.txt sitemap.xml _headers
 
 .PHONY: help serve kill dist deploy
 help:
