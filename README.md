@@ -8,6 +8,8 @@ The open source projects and experiments live at [neorgon.com](https://neorgon.c
 ## Apps
 
 - [Ruche](https://ruche.neorgon.org): a work ledger for AI agents (provisional, see /standard/). Source: [energon-a-secas/ruche-agent](https://github.com/energon-a-secas/ruche-agent)
+- [Cerebrotrust](https://cerebrotrust.neorgon.org): measure an AI app you did not build (provisional). Source: [LucianoAdonis/cerebrotrust](https://github.com/LucianoAdonis/cerebrotrust)
+- [Anvil](https://anvil.neorgon.com): a desktop workbench for local language models (provisional). Source: [LucianoAdonis/anvil](https://github.com/LucianoAdonis/anvil)
 
 ## Run
 
