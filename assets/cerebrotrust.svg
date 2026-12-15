@@ -1,8 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#1c1210"/>
-  <g transform="translate(8 8)" fill="none" stroke="#efe6dc" stroke-width="2.2" stroke-linecap="round">
-    <rect x="3" y="5" width="42" height="38" rx="4"/>
-    <path d="M11 17h26M11 25h17M11 33h10"/>
-  </g>
-  <circle cx="44" cy="40" r="5.5" fill="#c8371e"/>
+  <!-- neorgon.org icon family: Cerebrotrust, an ice pick through the brain -->
+  <path d="M32 2 58 17v30L32 62 6 47V17Z" fill="#1c0e0c"/>
+  <path fill="#d5dce4" d="M32.00 51.00 L33.50 19.00 L30.50 19.00Z"/>
+  <path fill="#f1e4d6" d="M31 17C24 16.5 19 20.5 19 26C16.5 27.5 16 31.5 18 34C17.5 38.5 21 42 25.5 41.5C27 43.5 29 44 31 43.5Z"/>
+  <path fill="#f1e4d6" d="M33 17C40 16.5 45 20.5 45 26C47.5 27.5 48 31.5 46 34C46.5 38.5 43 42 38.5 41.5C37 43.5 35 44 33 43.5Z"/>
+  <path fill="#1c0e0c" d="M22 27.5h6v2h-6zM24 34h5v2h-5zM36 26h6v2h-6zM35 33h7v2h-7z"/>
+  <path fill="#8b96a3" d="M34.00 19.00 L34.00 16.80 L30.00 16.80 L30.00 19.00Z"/>
+  <path fill="#e8472b" d="M34.24 16.80 L34.80 10.80 L29.20 10.80 L29.76 16.80Z"/>
+  <circle cx="32.00" cy="10.80" r="2.80" fill="#e8472b"/>
 </svg>
