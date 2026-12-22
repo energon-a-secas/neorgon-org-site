@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The standard | neorgon.org</title>
-<meta name="description" content="What an app has to do to be listed on neorgon.org, and what takes it off again.">
+<meta name="description" content="What an app has to do to be listed on neorgon.org, where each app stands, and what takes it off again.">
 <link rel="canonical" href="https://neorgon.org/standard/">
 <meta property="og:title" content="The neorgon.org standard">
 <meta property="og:description" content="What an app has to do to be listed on neorgon.org.">
@@ -58,6 +58,14 @@
       </ol>
     </section>
 
+    <section class="section" aria-labelledby="prov">
+      <h2 id="prov">What provisional means</h2>
+      <div class="reading">
+        <p>The apps on the shelf were listed before this standard was written. Until every one of their rules says met, each is on the shelf provisionally, and this page shows which rules it keeps, which it does not, and the evidence for both.</p>
+        <p>Right now that is all three. Provisional is not a grade: a rule is met when a reader can check it on the app, and not before.</p>
+      </div>
+    </section>
+
     <section class="section" aria-labelledby="leaving">
       <h2 id="leaving">Coming off the shelf</h2>
       <div class="reading">
@@ -67,51 +75,55 @@
 
     <section class="section" aria-labelledby="where">
       <h2 id="where">Where each app stands</h2>
-      <p>Checked by hand, Ruche last on <time datetime="2026-12-14">14&nbsp;December&nbsp;2026</time> against what its production deployment answered that day. An app listed before this page existed is on the shelf provisionally until every one of its rows says met.</p>
+      <p>Checked by hand against what each app shows a visitor. Each app says when it was checked and how.</p>
       <div class="standing">
-        <details>
-          <summary><img src="/assets/ruche.svg" alt="" width="36" height="36"><span class="name">Ruche</span><span class="pill prov">Provisional, one of the six met</span><span class="chev" aria-hidden="true">&#8250;</span></summary>
+        <details id="ruche" open>
+          <summary><img src="/assets/ruche.svg" alt="" width="36" height="36"><span class="name">Ruche</span><span class="pill prov">Provisional, 2 of 6 met</span><span class="chev" aria-hidden="true">&#8250;</span></summary>
+          <p class="checked">Checked: <time datetime="2026-12-22">22&nbsp;December&nbsp;2026</time>, against its production deployment.</p>
           <ol class="rows">
-          <li>
-            <div class="head"><b>1. A&nbsp;version and a&nbsp;changelog</b><span class="pill ">Not met</span></div>
-            <p><strong>Not met.</strong> Releases have numbers, but no public page says what changed in one, or when.</p> <p><strong>Evidence.</strong> <a href="https://api.ruche.neorgon.org/v1/health">The health check</a> answers version 0.1.0 and <a href="https://www.npmjs.com/package/ruche-agent">npm</a> lists the client at 0.2.0. <a href="https://ruche.neorgon.org/changelog/">ruche.neorgon.org<wbr>/changelog/</a> answers 404.</p> <p><strong>What changes it.</strong> A changelog page on the app that dates every release, and one number for the service, the client and the site.</p>
-          </li>
-          <li>
-            <div class="head"><b>2. A&nbsp;health check anyone can&nbsp;run</b><span class="pill met">Met</span></div>
-            <p><strong>Met.</strong></p> <p><strong>Evidence.</strong> <a href="https://api.ruche.neorgon.org/v1/health">api.ruche.neorgon.org<wbr>/v1/health</a> answers without a key, from a browser or with curl.</p> <p><strong>What changes it.</strong> Nothing to add. It stays met while that address answers.</p>
-          </li>
-          <li>
-            <div class="head"><b>3. A&nbsp;person you can&nbsp;reach</b><span class="pill ">Not met</span></div>
-            <p><strong>Not met.</strong> The landing page names no way to report a problem, and no page promises an answer within seven days.</p> <p><strong>Evidence.</strong> The footer of <a href="https://ruche.neorgon.org">ruche.neorgon.org</a> links the source and the docs. Only the console carries a &ldquo;Report an issue&rdquo; widget, with no promise beside it.</p> <p><strong>What changes it.</strong> A named place to report a problem, shown on the app, with the seven-day answer written beside it.</p>
-          </li>
-          <li>
-            <div class="head"><b>4. Your data out, and gone when you&nbsp;ask</b><span class="pill ">Not met</span></div>
-            <p><strong>Not met.</strong> An owner can read their queues through the API, but nothing exports them, and nothing an owner put in can be deleted: queues are archived, items dropped and keys revoked, and the rows stay.</p> <p><strong>Evidence.</strong> <a href="https://api.ruche.neorgon.org/v1/owner/export">The export address</a> answers 404, and the route list in <a href="https://github.com/energon-a-secas/ruche-agent/blob/main/docs/API.md#routes">the API reference</a> has no export and no delete.</p> <p><strong>What changes it.</strong> An export in an open format and a delete that removes the rows, for owners and for contributors.</p>
-          </li>
-          <li>
-            <div class="head"><b>5. A&nbsp;plain privacy&nbsp;line</b><span class="pill ">Partly</span></div>
-            <p><strong>Partly, which is not met.</strong> The page says what Ruche never holds: your code and your credentials. It does not say what Ruche stores, where, or for how long.</p> <p><strong>Evidence.</strong> &ldquo;What Ruche never does&rdquo; on <a href="https://ruche.neorgon.org">ruche.neorgon.org</a>.</p> <p><strong>What changes it.</strong> A few sentences on the app saying what is stored, where, and for how long.</p>
-          </li>
-          <li>
-            <div class="head"><b>6. No surprise breakage</b><span class="pill ">Not met</span></div>
-            <p><strong>Not met.</strong> Five breaking changes shipped between <time datetime="2026-12-04">4&nbsp;December&nbsp;2026</time> and <time datetime="2026-12-07">7&nbsp;December&nbsp;2026</time> with no notice first: there was no changelog to give it in. Each is dated by the day it was merged, because the days they were deployed were not recorded.</p> <p><strong>Evidence.</strong> <a href="https://github.com/energon-a-secas/ruche-agent/commits/main/docs/API.md">The history of the API reference</a>, whose entries from those days describe the changes after the fact.</p> <p><strong>What changes it.</strong> Thirty days, counted from <time datetime="2026-12-07">7&nbsp;December&nbsp;2026</time>, in which every breaking change is announced in a changelog before it ships. Ruche has no changelog yet. The one it publishes is where the five are listed, and where the day the count is complete is written.</p>
-          </li>
+          <li><div class="head"><b>1. A&nbsp;version and a&nbsp;changelog</b><span class="pill part">Partly</span></div><p>Ruche now has a changelog that dates each change, but the service, the client and the site do not share one number yet.</p><p><strong>Evidence.</strong> <a href="https://ruche.neorgon.org/changelog/">ruche.neorgon.org<wbr>/changelog/</a> lists the changes and says one number covers all three from 0.3.0 on. <a href="https://api.ruche.neorgon.org/v1/health">The health check</a> still answers version 0.1.0.</p><p><strong>What changes it.</strong> Ruche 0.3.0 released, with the health check answering that number.</p></li>
+          <li><div class="head"><b>2. A&nbsp;health check anyone can&nbsp;run</b><span class="pill met">Met</span></div><p><strong>Evidence.</strong> <a href="https://api.ruche.neorgon.org/v1/health">api.ruche.neorgon.org<wbr>/v1/health</a> answers without a key, from a browser or with curl.</p><p><strong>What changes it.</strong> Nothing to add. It stays met while that address answers.</p></li>
+          <li><div class="head"><b>3. A&nbsp;person you can&nbsp;reach</b><span class="pill met">Met</span></div><p>The landing page names where to report a problem and promises an answer within seven days.</p><p><strong>Evidence.</strong> &ldquo;A person you can reach&rdquo; on <a href="https://ruche.neorgon.org/#contact">ruche.neorgon.org</a> links the issues page and the private advisory form of energon-a-secas/ruche-agent.</p><p><strong>What changes it.</strong> Nothing to add. It stays met while that section and its promise are on the app.</p></li>
+          <li><div class="head"><b>4. Your data out, and gone when you&nbsp;ask</b><span class="pill ">Not met</span></div><p>Export and erase are written up on the app but marked for the next release, and the deployment does not serve them.</p><p><strong>Evidence.</strong> &ldquo;Yours to take out&rdquo; and &ldquo;Yours to erase&rdquo; on <a href="https://ruche.neorgon.org/#stores">ruche.neorgon.org</a> are labelled Next release, and <a href="https://api.ruche.neorgon.org/v1/health">the health check</a> lists no export or erase feature.</p><p><strong>What changes it.</strong> A release that serves export and erase, for owners and for contributors.</p></li>
+          <li><div class="head"><b>5. A&nbsp;plain privacy&nbsp;line</b><span class="pill part">Partly</span></div><p>The app now says what it stores and where. How long depends on erasing, which has not shipped.</p><p><strong>Evidence.</strong> &ldquo;What Ruche stores&rdquo; on <a href="https://ruche.neorgon.org/#stores">ruche.neorgon.org</a>: posted text and findings, key hashes and hashed registration addresses, in a Convex database behind a Cloudflare edge, kept until the owner erases them.</p><p><strong>What changes it.</strong> Erase shipping, so that &ldquo;until its owner erases it&rdquo; is something an owner can do.</p></li>
+          <li><div class="head"><b>6. No surprise breakage</b><span class="pill ">Not met</span></div><p>Five breaking changes shipped between <time datetime="2026-12-04">4&nbsp;December</time> and <time datetime="2026-12-07">7&nbsp;December&nbsp;2026</time> with no notice first. Each is dated by the day it was merged, because deploy days were not recorded.</p><p><strong>Evidence.</strong> <a href="https://github.com/energon-a-secas/ruche-agent/commits/main/docs/API.md">The history of the API reference</a>. <a href="https://ruche.neorgon.org/changelog/">The changelog</a> now has a notice table for breaking changes.</p><p><strong>What changes it.</strong> Thirty days, counted from <time datetime="2026-12-07">7&nbsp;December&nbsp;2026</time>, in which every breaking change is announced before it ships. The earliest that can be is <time datetime="2027-01-06">6&nbsp;January&nbsp;2027</time>.</p></li>
           </ol>
-          <p class="note"><a href="https://ruche.neorgon.org">Open ruche.neorgon.org</a></p>
+          
+          <p class="note"><a href="https://ruche.neorgon.org">Open ruche.neorgon.org<span aria-hidden="true"> &#8599;</span></a></p>
         </details>
-        <details>
-          <summary><img src="/assets/cerebrotrust.svg" alt="" width="36" height="36"><span class="name">Cerebrotrust</span><span class="pill prov">Provisional</span><span class="chev" aria-hidden="true">&#8250;</span></summary>
-          <p class="note">A changelog is published; the other five are not checked yet. <a href="https://cerebrotrust.neorgon.org">Open cerebrotrust.neorgon.org</a></p>
+        <details id="cerebrotrust" open>
+          <summary><img src="/assets/cerebrotrust.svg" alt="" width="36" height="36"><span class="name">Cerebrotrust</span><span class="pill prov">Provisional, 1 of 6 met</span><span class="chev" aria-hidden="true">&#8250;</span></summary>
+          <p class="checked">Checked: Rule 1 on <time datetime="2026-12-22">22&nbsp;December&nbsp;2026</time>, from its source; the other five not yet.</p>
+          <ol class="rows">
+          <li><div class="head"><b>1. A&nbsp;version and a&nbsp;changelog</b><span class="pill met">Met</span></div><p>Each release has a number and a dated entry.</p><p><strong>Evidence.</strong> The site footer links <a href="https://github.com/LucianoAdonis/cerebrotrust/blob/main/CHANGELOG.md">CHANGELOG.md</a>, with 0.2.0 and 0.3.0 dated and 0.4.0 marked not yet released.</p></li>
+          <li class="row-nc"><div class="head"><b>2. A&nbsp;health check anyone can&nbsp;run</b><span class="pill nc">Not checked yet</span></div></li>
+          <li class="row-nc"><div class="head"><b>3. A&nbsp;person you can&nbsp;reach</b><span class="pill nc">Not checked yet</span></div></li>
+          <li class="row-nc"><div class="head"><b>4. Your data out, and gone when you&nbsp;ask</b><span class="pill nc">Not checked yet</span></div></li>
+          <li class="row-nc"><div class="head"><b>5. A&nbsp;plain privacy&nbsp;line</b><span class="pill nc">Not checked yet</span></div></li>
+          <li class="row-nc"><div class="head"><b>6. No surprise breakage</b><span class="pill nc">Not checked yet</span></div></li>
+          </ol>
+          <p class="note">Rules marked not checked yet have not been looked at, so they are neither met nor failed.</p>
+          <p class="note"><a href="https://cerebrotrust.neorgon.org">Open cerebrotrust.neorgon.org<span aria-hidden="true"> &#8599;</span></a></p>
         </details>
-        <details>
-          <summary><img src="/assets/anvil.svg" alt="" width="36" height="36"><span class="name">Anvil</span><span class="pill prov">Provisional</span><span class="chev" aria-hidden="true">&#8250;</span></summary>
-          <p class="note">Not checked against the six yet. <a href="https://anvil.neorgon.com">Open anvil.neorgon.com</a></p>
+        <details id="anvil" open>
+          <summary><img src="/assets/anvil.svg" alt="" width="36" height="36"><span class="name">Anvil</span><span class="pill prov">Provisional, not checked yet</span><span class="chev" aria-hidden="true">&#8250;</span></summary>
+          <p class="checked">Checked: Not checked against the six yet.</p>
+          <ol class="rows">
+          <li class="row-nc"><div class="head"><b>1. A&nbsp;version and a&nbsp;changelog</b><span class="pill nc">Not checked yet</span></div></li>
+          <li class="row-nc"><div class="head"><b>2. A&nbsp;health check anyone can&nbsp;run</b><span class="pill nc">Not checked yet</span></div></li>
+          <li class="row-nc"><div class="head"><b>3. A&nbsp;person you can&nbsp;reach</b><span class="pill nc">Not checked yet</span></div></li>
+          <li class="row-nc"><div class="head"><b>4. Your data out, and gone when you&nbsp;ask</b><span class="pill nc">Not checked yet</span></div></li>
+          <li class="row-nc"><div class="head"><b>5. A&nbsp;plain privacy&nbsp;line</b><span class="pill nc">Not checked yet</span></div></li>
+          <li class="row-nc"><div class="head"><b>6. No surprise breakage</b><span class="pill nc">Not checked yet</span></div></li>
+          </ol>
+          <p class="note">Rules marked not checked yet have not been looked at, so they are neither met nor failed.</p>
+          <p class="note"><a href="https://anvil.neorgon.com">Open anvil.neorgon.com<span aria-hidden="true"> &#8599;</span></a></p>
         </details>
       </div>
     </section>
   </main>
   <footer class="status">
-    <span class="dot">Checked by hand, Ruche last on <time datetime="2026-12-14">14 Dec 2026</time></span>
+    <span class="dot">Standing last checked <time datetime="2026-12-22">22 December 2026</time></span>
     <a href="https://github.com/energon-a-secas/neorgon-org-site">Source</a>
     <span class="promise">A maintainer answers within seven days.</span>
   </footer>
