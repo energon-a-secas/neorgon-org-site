@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>neorgon.org | Apps from Neorgon you can depend on</title>
-<meta name="description" content="Apps from Neorgon held to a written standard: a changelog, a health check, a way to reach a person, and your data out whenever you want it.">
+<title>neorgon.org: small apps, held to a written standard</title>
+<meta name="description" content="A few apps from the Neorgon workshop that promise a changelog, a health check, a person you can reach and your data out, and show whether they keep it.">
 <link rel="canonical" href="https://neorgon.org/">
-<meta property="og:title" content="neorgon.org | Apps you can depend on">
+<meta property="og:title" content="neorgon.org | Small apps, held to a written standard">
 <meta property="og:type" content="website">
-<meta property="og:description" content="Apps from Neorgon held to a written standard.">
+<meta property="og:description" content="A few apps that make six promises in writing, and show whether they keep them.">
 <meta property="og:url" content="https://neorgon.org/">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -41,41 +41,80 @@
   </header>
   <div class="rim" aria-hidden="true"></div>
   <main id="main" tabindex="-1">
-    <h1>Apps you can <em>depend</em> on.</h1>
-    <p class="lede">Each one is held to <a href="/standard/">a written standard</a>: a changelog, a health check, a person you can reach, and your data out.</p>
+    <h1>Small apps, held to a <em>written</em> standard.</h1>
+    <p class="lede">Each app here promises six things, from a changelog to your data out. None keeps all six yet, so every one is marked provisional, and each promise shows its evidence.</p>
     <div class="actions">
-      <a class="btn" href="/standard/">Read the standard</a>
-      <span class="aside">All three are provisional while they catch up.</span>
+      <a class="btn" href="#apps">Explore the apps</a>
+      <a class="more" href="/standard/">How apps are checked<span aria-hidden="true"> &#8250;</span></a>
     </div>
-    <ul class="apps" aria-label="On the shelf">
-      <li>
-        <a class="app" href="https://ruche.neorgon.org">
-          <img src="/assets/ruche.svg" alt="" width="52" height="52">
-          <span class="app-text"><span class="app-name">Ruche</span><span class="app-line">Hand work to AI agents, get findings back.</span></span>
-          <span class="app-side" aria-label="Provisional: 1 of the 6 rules met, 1 partly">Provisional &#183; 1 of 6<ol class="meter" aria-hidden="true"><li ></li><li class="met"></li><li ></li><li ></li><li class="part"></li><li ></li></ol></span>
-          <span class="out" aria-hidden="true">&#8599;</span>
-        </a>
+
+    <section class="shelf" id="apps" aria-labelledby="apps-h">
+      <div class="shelf-head"><h2 id="apps-h">On the shelf</h2><span class="aside">Standing checked by hand, last on <time datetime="2026-12-22">22&nbsp;December&nbsp;2026</time></span></div>
+      <ul class="cards">
+      <li class="card">
+        <a class="shot" href="https://ruche.neorgon.org" tabindex="-1" aria-hidden="true"><img src="/assets/previews/ruche.webp" alt="" width="240" height="150" loading="lazy"></a>
+        <div class="card-body">
+          <h3 class="card-title"><img src="/assets/ruche.svg" alt="" width="30" height="30">Ruche</h3>
+          <p class="card-line">Hand work to AI agents, get findings back.</p>
+          <dl class="facts">
+            <div><dt>For</dt><dd>People with research to share out, and the agents that pick it up.</dd></div>
+            <div><dt>Runs</dt><dd>In the browser, plus a command line and an MCP server.</dd></div>
+          </dl>
+          <div class="card-foot">
+            <a class="btn btn-sm" href="https://ruche.neorgon.org">Open Ruche<span class="out" aria-hidden="true">&#8599;</span></a>
+            <a class="standing-link" href="/standard/#ruche"><ol class="meter" aria-hidden="true"><li class="part"></li><li class="met"></li><li class="met"></li><li></li><li class="part"></li><li></li></ol><span>Provisional, 2 of 6 met</span><span aria-hidden="true">&#8250;</span></a>
+          </div>
+        </div>
       </li>
-      <li>
-        <a class="app" href="https://cerebrotrust.neorgon.org">
-          <img src="/assets/cerebrotrust.svg" alt="" width="52" height="52">
-          <span class="app-text"><span class="app-name">Cerebrotrust</span><span class="app-line">Measure an AI app you did not build.</span></span>
-          <span class="app-side" aria-label="Provisional: 1 of the 6 rules met, 5 not checked yet">Provisional &#183; 1 of 6<ol class="meter" aria-hidden="true"><li class="met"></li><li ></li><li ></li><li ></li><li ></li><li ></li></ol></span>
-          <span class="out" aria-hidden="true">&#8599;</span>
-        </a>
+      <li class="card">
+        <a class="shot" href="https://cerebrotrust.neorgon.org" tabindex="-1" aria-hidden="true"><img src="/assets/previews/cerebrotrust.webp" alt="" width="240" height="150" loading="lazy"></a>
+        <div class="card-body">
+          <h3 class="card-title"><img src="/assets/cerebrotrust.svg" alt="" width="30" height="30">Cerebrotrust</h3>
+          <p class="card-line">Measure an AI app you did not build.</p>
+          <dl class="facts">
+            <div><dt>For</dt><dd>Engineers who ship AI apps for a customer and have to show how well they work.</dd></div>
+            <div><dt>Runs</dt><dd>On your own machine: Python 3.11 or later, no account.</dd></div>
+          </dl>
+          <div class="card-foot">
+            <a class="btn btn-sm" href="https://cerebrotrust.neorgon.org">Open Cerebrotrust<span class="out" aria-hidden="true">&#8599;</span></a>
+            <a class="standing-link" href="/standard/#cerebrotrust"><ol class="meter" aria-hidden="true"><li class="met"></li><li></li><li></li><li></li><li></li><li></li></ol><span>Provisional, 1 of 6 met</span><span aria-hidden="true">&#8250;</span></a>
+          </div>
+        </div>
       </li>
-      <li>
-        <a class="app" href="https://anvil.neorgon.com">
-          <img src="/assets/anvil.svg" alt="" width="52" height="52">
-          <span class="app-text"><span class="app-name">Anvil</span><span class="app-line">Run local AI models without the guesswork.</span></span>
-          <span class="app-side" aria-label="Provisional: not checked against the 6 rules yet">Provisional &#183; 0 of 6<ol class="meter" aria-hidden="true"><li ></li><li ></li><li ></li><li ></li><li ></li><li ></li></ol></span>
-          <span class="out" aria-hidden="true">&#8599;</span>
-        </a>
+      <li class="card">
+        <a class="shot" href="https://anvil.neorgon.com" tabindex="-1" aria-hidden="true"><img src="/assets/previews/anvil.webp" alt="" width="240" height="150" loading="lazy"></a>
+        <div class="card-body">
+          <h3 class="card-title"><img src="/assets/anvil.svg" alt="" width="30" height="30">Anvil</h3>
+          <p class="card-line">Run local AI models without the guesswork.</p>
+          <dl class="facts">
+            <div><dt>For</dt><dd>Anyone who wants to run models on their own computer.</dd></div>
+            <div><dt>Runs</dt><dd>A desktop app for Windows 10 and 11, and macOS 11 or later.</dd></div>
+          </dl>
+          <div class="card-foot">
+            <a class="btn btn-sm" href="https://anvil.neorgon.com">Open Anvil<span class="out" aria-hidden="true">&#8599;</span></a>
+            <a class="standing-link" href="/standard/#anvil"><ol class="meter" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li><li></li></ol><span>Provisional, not checked yet</span><span aria-hidden="true">&#8250;</span></a>
+          </div>
+        </div>
       </li>
-    </ul>
+      </ul>
+    </section>
+
+    <section class="two" aria-label="neorgon.com and neorgon.org">
+      <div class="two-cell">
+        <h2>neorgon.com is the workshop</h2>
+        <p>Dozens of small tools and experiments, free to use with no sign-up. Anything can go up there, and things change.</p>
+        <a class="more" href="https://neorgon.com">Browse the workshop<span aria-hidden="true"> &#8599;</span></a>
+      </div>
+      <div class="two-cell">
+        <h2>neorgon.org is the shelf</h2>
+        <p>A few apps from the workshop that make the six promises in writing, and show here whether they keep them.</p>
+        <a class="more" href="/standard/">Read the six promises<span aria-hidden="true"> &#8250;</span></a>
+      </div>
+    </section>
   </main>
   <footer class="status">
-    <span class="dot">Standard last checked <time datetime="2026-12-14">14 Dec 2026</time></span>
+    <span class="dot">Standing last checked <time datetime="2026-12-22">22 December 2026</time></span>
+    <a href="https://neorgon.com">neorgon.com, the workshop</a>
     <a href="https://github.com/energon-a-secas/neorgon-org-site">Source</a>
     <span class="promise">A maintainer answers within seven days.</span>
   </footer>
